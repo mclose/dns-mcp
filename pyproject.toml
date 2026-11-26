@@ -17,7 +17,7 @@ dependencies = [
     "httpx[http2]>=0.27",
     # Imported directly by server.py (dns.reversename for reverse_dns).
     "dnspython>=2.6",
-    "dns-tool @ https://dist.lab.deflationhollow.net/dns_tool-0.17.0-py3-none-any.whl",
+    "dns-tool @ https://dist.lab.deflationhollow.net/dns_tool-0.18.0-py3-none-any.whl",
 ]
 
 [dependency-groups]
